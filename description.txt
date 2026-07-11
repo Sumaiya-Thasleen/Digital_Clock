@@ -1,0 +1,5 @@
+Digital Clock Application
+• Built a real-time digital clock using HTML, CSS, and JavaScript with 12-hour format and AM/PM indicator
+• Implemented dynamic time updates using setInterval() for real-time synchronization
+• Designed responsive UI with premium glass-morphism effects and animated gradient backgrounds
+• Applied modern CSS techniques including backdrop-filter, CSS gradients, and flexbox layouts
